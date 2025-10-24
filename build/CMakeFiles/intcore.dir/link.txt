@@ -1,0 +1,2 @@
+/usr/bin/ar qc libintcore.a CMakeFiles/intcore.dir/src/integration.cpp.o
+/usr/bin/ranlib libintcore.a

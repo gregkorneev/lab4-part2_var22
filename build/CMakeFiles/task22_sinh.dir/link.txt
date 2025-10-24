@@ -1,0 +1,1 @@
+/usr/bin/c++ -Wl,--dependency-file=CMakeFiles/task22_sinh.dir/link.d CMakeFiles/task22_sinh.dir/src/task22_sinh.cpp.o -o bin/task22_sinh  libintcore.a
